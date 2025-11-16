@@ -1,0 +1,9 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "javafx/lib/**/*.jar"
+    ],
+    "java.configuration.runtimes": [],
+    "java.compile.nullAnalysis.mode": "automatic"
+}
+
